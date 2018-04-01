@@ -5,7 +5,6 @@ Deployment instruction can be found in README.
 * [Wire Frame](https://app.moqups.com/turui1231@gmail.com/Y1CeIfxHBL/view)
 * [New API Design](https://github.com/Vino4/Groupify/wiki/New-API-Design)
 * [Alogrithm](https://github.com/Vino4/Groupify/wiki/Algorithm)
-* [Beta Features (Not in MVP)](https://github.com/Vino4/Groupify/wiki/BETA-Features-(Not-in-MVP))
 * [MVP Features](https://github.com/Vino4/Groupify/wiki/MVP-Features)
 * [Progress Log](https://github.com/Vino4/Groupify/wiki/Progress-Log)
 
